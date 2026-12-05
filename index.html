@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CablePay</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header>
+    <h1>CablePay</h1>
+    <p>Cable TV Payment Management</p>
+</header>
+
+<main>
+    < class="card">
+        <h2>Customer Payment</h2>
+
+        <label>Customer Name</label>
+        <input type="text" id="customer"
+        placeholder="Enter customer name">
+
+        <label>Mobile Number</label>
+        <input type="tel" id="mobile"
+        placeholder="Enter mobile number">
+
+        <label>Monthly Fee (₹)</label>
+        <input type="number" id="amount"
+        placeholder="Enter amount">
+
+        <button onclick="payNow()">Pay Now</button>
+
+ <section class="card">
+    <h2>Customer Payment</h2>
+
+    <label>Customer Name</label>
+    <input type="text" id="customer"
+    placeholder="Enter customer name">
+
+    <label>Street Name</label>
+    <input type="text" id="street"
+    placeholder="Enter street name">
+
+    <label>City Name</label>
+    <input type="text" id="city"
+    placeholder="Enter city name">
+
+    <label>Mobile Number</label>
+    <input type="tel" id="mobile"
+    placeholder="Enter mobile number">
+
+    <label>Select Cable TV Plan</label>
+    <select id="plan" onchange="updateAmount()">
+        <option value="">Select your plan</option>
+        <option value="180">Basic Plan - ₹180</option>
+        <option value="220">Classic Plan - ₹220</option>
+        <option value="350">Full HD Plan - ₹350</option>
+    </select>
+
+    <label>Monthly Fee (₹)</label>
+    <input type="number" id="amount"
+    placeholder="Select a plan to see amount"
+    readonly>
+
+    <button onclick="payNow()">Pay Now</button>
+
+    <p id="result"></p>
+ </section>        <section class="card">
+    <h2>Customer Payment</h2>
+
+    <label>Customer Name</label>
+    <input type="text" id="customer"
+    placeholder="Enter customer name">
+
+    <label>Street Name</label>
+    <input type="text" id="street"
+    placeholder="Enter street name">
+
+    <label>City Name</label>
+    <input type="text" id="city"
+    placeholder="Enter city name">
+
+    <label>Mobile Number</label>
+    <input type="tel" id="mobile"
+    placeholder="Enter mobile number">
+
+    <label>Select Cable TV Plan</label>
+    <select id="plan" onchange="updateAmount()">
+        <option value="">Select your plan</option>
+        <option value="180">Basic Plan - ₹180</option>
+        <option value="220">Classic Plan - ₹220</option>
+        <option value="350">Full HD Plan - ₹350</option>
+    </select>
+
+    <label>Monthly Fee (₹)</label>
+    <input type="number" id="amount"
+    placeholder="Select a plan to see amount"
+    readonly>
+
+    <button onclick="payNow()">Pay Now</button>
+
+    <p id="result"></p>
+</section>
+    
+</main>
+
+<footer>
+    <p>Copyright 2026 CablePay</p>
+</footer>
+
+<script src="Script.js"></script>
+</body>
+</html><label>STB Number:</label>
+<input type="text" id="stb" placeholder="Enter  STB Number">
